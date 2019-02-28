@@ -1,0 +1,1 @@
+![](http://i.piccy.info/i9/3d86c53b8599961f9f720fdcce07e782/1551370111/52361/1304710/Snymok_ekrana_2019_02_28_v_18_01_57.png)
